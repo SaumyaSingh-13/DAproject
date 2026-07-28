@@ -41,15 +41,19 @@ python eda.py
 
 ### 1. Survival Count
 Shows the number of passengers who survived and did not survive.
+![Survival Count](survival_count.png)
 
 ### 2. Age Distribution
 Displays the distribution of passengers' ages.
+![Age Distribution](age_distribution.png)
 
 ### 3. Fare Distribution
 Shows how ticket fares are distributed.
+![Fare Distribution](fare_distribution.png)
 
 ### 4. Correlation Heatmap
 Shows the correlation between numerical features.
+![Correlation Heatmap](correlation_heatmap.png)
 
 ## Project Files
 
