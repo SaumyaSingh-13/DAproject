@@ -36,3 +36,32 @@ python eda.py
 
 ## Author
 **Saumya Singh**
+
+## Visualizations
+
+### 1. Survival Count
+Shows the number of passengers who survived and did not survive.
+![Survival Count](survival_count.png)
+
+### 2. Age Distribution
+Displays the distribution of passengers' ages.
+![Age Distribution](age_distribution.png)
+
+### 3. Fare Distribution
+Shows how ticket fares are distributed.
+![Fare Distribution](fare_distribution.png)
+
+### 4. Correlation Heatmap
+Shows the correlation between numerical features.
+![Correlation Heatmap](correlation_heatmap.png)
+
+## Project Files
+
+- eda.py
+- visualization.py
+- train_and_test2.csv
+- survival_count.png
+- age_distribution.png
+- fare_distribution.png
+- correlation_heatmap.png
+- README.md
